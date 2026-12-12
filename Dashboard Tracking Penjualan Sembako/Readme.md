@@ -28,6 +28,7 @@ Secara garis besar, pencatatan transaksinya pakai kolom-kolom berikut:
 2. Tiap ada barang keluar, tinggal input tanggal, nama barang, sama jumlah (`Qty`)-nya di tabel transaksi.
 3. Kolom total dan profit bakal keisi otomatis, dan rekap di halaman depan bakal ikut ke-update.
 
----
+## Visualisasi Dashboard
+<img width="973" height="655" alt="Screenshot 2026-12-11 154431" src="https://github.com/user-attachments/assets/4523689d-0336-4f8b-8ccd-75c662adcbc2" />
 
 *Catatan: Jangan lupa backup file secara berkala sebelum ngubah rumus di kolom total atau bagian ringkasan.*
