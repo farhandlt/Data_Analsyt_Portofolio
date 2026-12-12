@@ -1,0 +1,7 @@
+id,name,slug,icon,color,is_active
+5a88b817-be9d-4f38-8168-95a5a93ce0f8,minum,minum,cup-soda,#0284C7,true
+9f6bb2f0-8e65-4113-ace2-64b1fa0c0701,Galon Test,galon-test,droplet,#2563EB,true
+b709af4d-06bb-4f4a-b0bb-9085c08afe62,GAS,gas,flame,#0284C7,true
+cf9f63f8-3561-4cc5-b954-3cdc5ab4cca3,Gas Test,gas-test,flame,#C2410C,true
+daff6fd7-706e-4d1c-bed5-d5193e1e8281,Minuman Test,minuman-test,package,#0F766E,true
+ea1003e8-0d98-4848-83f9-267a13de04a7,Aksesori Test,aksesori-test,package,#64748B,true

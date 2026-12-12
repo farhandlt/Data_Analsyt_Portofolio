@@ -1,0 +1,26 @@
+id,code,type,source,payment_method,status,is_reconciled,cashier_id,total,void_reason,created_at,cash_received,change_amount,payment_confirmed,idempotency_key
+09ec84c4-e756-4987-95ad-e488c2ba30b2,POS-20261201-093416-A8R,sale,walk-in,CASH,completed,false,f5635ca8-fccb-43ea-b10f-5ad2faf829c8,450000,,2026-12-01 09:34:16.766+07,,,,
+1f01e780-8b9a-4c5a-bd39-f6f107b79c11,POS-20261201-095712-IGH,sale,walk-in,CASH,completed,false,f5635ca8-fccb-43ea-b10f-5ad2faf829c8,70000,,2026-12-01 09:57:12.772+07,,,,
+29144cf0-7f7a-4510-ad40-63fbda15973d,POS-20261201-185947-7IT,sale,walk-in,CASH,completed,false,f5635ca8-fccb-43ea-b10f-5ad2faf829c8,110000,,2026-12-01 18:59:47.898+07,110000,0,,7ad2d73c-1b17-4b64-820b-cfedfe71a619
+3fea6a2c-4423-4be1-947d-9f9179fce593,POS-20261130-150622-TW9,sale,walk-in,CASH,completed,false,17cb0d49-d503-4580-bd30-16ef4a6aac4c,66000,,2026-11-30 15:06:22.538+07,,,,
+4ce48333-aeb4-485d-b5f3-4be97e1818bd,POS-20261202-175905-PEF,sale,walk-in,QRIS,completed,false,f5635ca8-fccb-43ea-b10f-5ad2faf829c8,20000,,2026-12-02 17:59:05.245+07,,,true,6723175d-c307-4a01-ac37-b2529aa6c192
+629d8a98-f2a0-46c4-aa5b-b846bde28cd1,POS-20261201-083849-DK9,sale,walk-in,CASH,completed,false,17cb0d49-d503-4580-bd30-16ef4a6aac4c,40000,,2026-12-01 08:38:49.826+07,,,,
+6498eaae-cf7c-4d7d-af7f-36f706b255f6,POS-20261201-095552-E15,sale,walk-in,CASH,completed,false,f5635ca8-fccb-43ea-b10f-5ad2faf829c8,4,,2026-12-01 09:55:52.174+07,,,,
+6655a3c1-9d5b-49e1-a6f1-525523191a40,POS-20261201-193126-PAE,sale,WhatsApp,QRIS,completed,false,17cb0d49-d503-4580-bd30-16ef4a6aac4c,8000,,2026-12-01 19:31:26.7+07,,,true,7b2aad8c-84b4-4173-a4cd-ff5fa19170b2
+713f30ce-f41a-491e-bb9e-0578e5c98696,POS-20261201-095728-5NW,sale,walk-in,CASH,completed,false,afc11d65-87e4-491f-a5de-a4e6482807a1,77000,,2026-12-01 09:57:28.01+07,,,,
+75787361-7ad6-43d0-87ef-c3bc4c69a223,PURCH-20261201-161318-4V8,purchase,walk-in,CASH,completed,false,17cb0d49-d503-4580-bd30-16ef4a6aac4c,45000,,2026-12-01 16:13:18.401+07,,,,
+8734e6c2-e15c-4963-9fa1-be67a4d60c44,POS-20261201-095848-YET,sale,walk-in,CASH,completed,false,afc11d65-87e4-491f-a5de-a4e6482807a1,40000,,2026-12-01 09:58:48.514+07,,,,
+8ca4ef08-2c09-40c7-83ca-42c10efb27ed,POS-20261201-155649-DY6,sale,walk-in,QRIS,completed,false,17cb0d49-d503-4580-bd30-16ef4a6aac4c,4000,,2026-12-01 15:56:49.805+07,,,true,2b3fc40f-447d-446b-9cec-9cf575434afe
+948583d5-3eaa-47fb-be67-6fea6bf82590,POS-20261202-175801-BCT,sale,walk-in,CASH,completed,false,17cb0d49-d503-4580-bd30-16ef4a6aac4c,44000,,2026-12-02 17:58:01.788+07,100000,56000,,dd2ad577-7189-4771-b727-3af4eb26efbd
+a10538e4-390c-42a2-b614-bb7ec6e9bcb2,POS-20261201-084338-VDF,sale,WhatsApp,CASH,completed,false,17cb0d49-d503-4580-bd30-16ef4a6aac4c,16000,,2026-12-01 08:43:38.06+07,,,,
+a63228e1-6650-4f4d-83b7-51ff26035411,PURCH-20261201-094305-2TQ,purchase,walk-in,CASH,completed,false,17cb0d49-d503-4580-bd30-16ef4a6aac4c,5,,2026-12-01 09:43:05.193+07,,,,
+ab5f23c4-d04b-4af6-bdbd-6d40be16a28e,POS-20261201-095642-QIE,sale,walk-in,CASH,completed,false,afc11d65-87e4-491f-a5de-a4e6482807a1,28000,,2026-12-01 09:56:42.406+07,,,,
+c09a2742-7169-4a17-a0b9-ec9588318a09,POS-20261201-155740-R4H,sale,WhatsApp,QRIS,completed,false,17cb0d49-d503-4580-bd30-16ef4a6aac4c,20000,,2026-12-01 15:57:40.983+07,,,true,d7dbf0ac-e8a3-4819-bd76-e04630847599
+c993ce30-7ccc-466d-aab4-03ddb72ec087,PURCH-20261201-083658-4J7,purchase,walk-in,CASH,completed,false,17cb0d49-d503-4580-bd30-16ef4a6aac4c,156000,,2026-12-01 08:36:58.215+07,,,,
+cf58a5c8-d6bd-461e-be2d-1a17c615dafb,POS-20261201-190003-UJV,sale,walk-in,QRIS,completed,false,f5635ca8-fccb-43ea-b10f-5ad2faf829c8,150000,,2026-12-01 19:00:03.606+07,,,true,761bf8cd-db42-4482-8d41-4c0085686193
+d60a9605-d10a-4af4-aa3a-9097e652a014,POS-20261201-095803-IIE,sale,walk-in,CASH,completed,false,f5635ca8-fccb-43ea-b10f-5ad2faf829c8,35000,,2026-12-01 09:58:03.108+07,,,,
+e12a2b98-4258-445c-8886-9e1faba5cc0e,POS-20261129-221315-IFO,sale,walk-in,CASH,void,false,17cb0d49-d503-4580-bd30-16ef4a6aac4c,1050000,asd,2026-11-29 22:13:15.771+07,,,,
+e74df596-23c1-4ece-a2ef-29d37dd1a33f,POS-20261129-221215-4KK,sale,walk-in,CASH,void,false,17cb0d49-d503-4580-bd30-16ef4a6aac4c,150000,asd,2026-11-29 22:12:15.845+07,,,,
+e89b462c-137b-492d-bb88-5c0f2fc7af0d,POS-20261201-094118-33E,sale,walk-in,CASH,void,false,17cb0d49-d503-4580-bd30-16ef4a6aac4c,6,TESTING,2026-12-01 09:41:18.909+07,,,,
+f941528e-5216-4d2d-a5dd-084fb171422c,PURCH-20261201-095110-TFZ,purchase,walk-in,CASH,completed,false,17cb0d49-d503-4580-bd30-16ef4a6aac4c,45000,,2026-12-01 09:51:10.898+07,,,,
+fad99a89-f287-4551-8a40-956e41f90906,POS-20261201-154727-674,sale,walk-in,QRIS,completed,false,17cb0d49-d503-4580-bd30-16ef4a6aac4c,4000,,2026-12-01 15:47:27.241+07,,,true,968360d5-f62f-46ba-ad22-0843638ac267

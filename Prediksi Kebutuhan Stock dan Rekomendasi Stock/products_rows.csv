@@ -1,0 +1,20 @@
+id,sku,name,category_id,unit,variant,cost_price,sell_price,current_stock,min_stock,icon,color,is_archived
+15b6da23-e7df-4315-ae31-94bd9ad235dd,TEST-111,tes2,5a88b817-be9d-4f38-8168-95a5a93ce0f8,pcs,,3,4,0,1,cup-soda,#0EA5E9,false
+294708be-0d0a-4f19-8bc7-6843a6ddac8f,TEST-003,Gas Test 12 kg,b709af4d-06bb-4f4a-b0bb-9085c08afe62,pcs,12kg,180000,200000,1,1,flame,#0F766E,false
+373defae-738a-4d0a-81a0-4258bcb66bc2,QA-IMP-001,Gas LPG Test 3 kg,cf9f63f8-3561-4cc5-b954-3cdc5ab4cca3,tabung,3 kg,18000,22000,8,3,flame,#C2410C,false
+427db5b4-4542-4890-aa86-5d49aef66730,QA-IMP-005,Galon Test B,9f6bb2f0-8e65-4113-ace2-64b1fa0c0701,galon,19 liter,13000,20000,10,2,droplet,#2563EB,true
+43251619-f9c2-4646-9f53-2506e4d134d6,QA-IMP-007,Air Mineral Test 600 ml,daff6fd7-706e-4d1c-bed5-d5193e1e8281,botol,600 ml,2500,4000,41,10,package,#0F766E,false
+461cebb2-98b1-4fd7-9cc9-e60f8ee0efd0,QA-IMP-003,Gas LPG Test 5.5 kg,cf9f63f8-3561-4cc5-b954-3cdc5ab4cca3,tabung,5.5 kg,90000,110000,7,2,flame,#C2410C,false
+59e00f0d-e975-48cb-a241-453987e084ce,QA-IMP-002,Gas LPG Test 12 kg,cf9f63f8-3561-4cc5-b954-3cdc5ab4cca3,tabung,12 kg,180000,200000,1,1,flame,#C2410C,false
+698b206b-7b94-42f6-8715-798c878485f2,QA-IMP-010,Pompa Galon Test,ea1003e8-0d98-4848-83f9-267a13de04a7,pcs,Manual,15000,25000,0,3,package,#64748B,false
+70b1ff2f-60e0-4bdd-b3e1-0b11f92b0999,QA-ERR-001,Produk Valid Test,cf9f63f8-3561-4cc5-b954-3cdc5ab4cca3,tabung,3 kg,1000,2000,5,2,flame,#C2410C,false
+750c7d90-5331-47d2-8847-7662340dd38a,QA-IMP-006,Galon Test C,9f6bb2f0-8e65-4113-ace2-64b1fa0c0701,galon,15 liter,10000,16000,2,3,droplet,#2563EB,false
+84c7c0ac-7737-4a47-b773-3d7828f35680,QA-IMP-008,Air Mineral Test 1500 ml,daff6fd7-706e-4d1c-bed5-d5193e1e8281,botol,1500 ml,4500,7000,14,5,package,#0F766E,false
+86229450-15a3-4911-93bd-fa96d3e546d1,TEST-002,Galon Test A,b709af4d-06bb-4f4a-b0bb-9085c08afe62,pcs,3kg,15000,20000,19,5,flame,#0F766E,false
+8e3f41d7-5520-4431-b2cc-c953f414b3ff,TEST-004,Galon Test B,b709af4d-06bb-4f4a-b0bb-9085c08afe62,pcs,2kg,16000,18000,0,2,flame,#EF4444,false
+910da4aa-f27c-4fb4-9131-b1c37540ee1d,QA-IMP-009,Regulator Gas Test,ea1003e8-0d98-4848-83f9-267a13de04a7,pcs,Standar,45000,60000,5,2,package,#64748B,false
+bba01a63-2fe1-4a4f-b9a0-91c8a815c3a4,TEST-999,TESTING999,ea1003e8-0d98-4848-83f9-267a13de04a7,pcs,,1,2,13,5,package,#0F766E,false
+d133917a-395b-4269-8774-819b064a456a,TEST-001,Gas Test 3 kg,b709af4d-06bb-4f4a-b0bb-9085c08afe62,pcs,3kg,19000,22000,7,3,flame,#10B981,true
+d6dde4a1-0191-479a-abe9-ce158aa54b45,QA-IMP-004,Galon Test A,9f6bb2f0-8e65-4113-ace2-64b1fa0c0701,galon,Isi ulang,5000,8000,9,3,droplet,#2563EB,false
+d9cdef10-66ec-4bcc-abe5-bbdadd521cc2,UKS-GAS-8KG,Gas LPG 8kg,b709af4d-06bb-4f4a-b0bb-9085c08afe62,pcs,8kg,100000,150000,6,5,flame,#0F766E,false
+e8c6369f-016f-4c0e-b949-0e1f283fb169,TEST-012,teh gelas,5a88b817-be9d-4f38-8168-95a5a93ce0f8,pcs,gelas,213,312,312,432,cup-soda,#0284C7,false
